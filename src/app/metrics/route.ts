@@ -1,5 +1,5 @@
 import {isPrometheusMetricsEnabled} from '@/environment';
-import {collectDefaultMetrics, register} from 'prom-client';
+import {collectDefaultMetrics, register} from '@prometheus-io/client';
 
 collectDefaultMetrics();
 
